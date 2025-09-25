@@ -1,6 +1,6 @@
 name: Github Actions demo
 run-name: ${{ github.actor }} is testing Github Actions
-on: [push]
+#on: [push]
 jobs:
   Export-github-actions:
     runs-on: ubuntu-latest
